@@ -1,5 +1,6 @@
-import { APPS, CATEGORIES, NOTICE, type App, type Category } from './apps.ts';
+import { APPS, CATEGORIES, type App, type Category } from './apps.ts';
 import { el, statusLabel } from './dom.ts';
+import { notice } from './notice.ts';
 import { search } from './search.ts';
 
 // Kept while an app is open, so that going back returns to the same list
@@ -53,7 +54,7 @@ export function listPage(): HTMLElement[] {
       ),
       el('div', { className: 'search' }, el('label', { htmlFor: 'find' }, 'Search apps'), box),
     ),
-    el('p', { className: 'notice' }, NOTICE),
+    notice(),
     tiles,
     results,
     el(

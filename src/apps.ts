@@ -22,9 +22,6 @@ export interface App {
   goodToKnow: string;
 }
 
-export const NOTICE =
-  'Use these apps at your own risk. They come with no support, and no responsibility is taken for any loss, damage or mistake.';
-
 export const APPS: App[] = [
   {
     id: 'page-turner',

@@ -11,7 +11,8 @@ The public front page for Muz's apps, on GitHub Pages. Plain TypeScript with no 
 - Where a help has no clean picture, take one from the app's demo with the demo bar hidden in the browser that takes it. Never change the app for this.
 - The 4x4 game's first picture is the white LandCruiser on the 4WD test track, without the camper trailer.
 - `status` is `Beta` below version 1.0 and `Released` from 1.0. Check it against the app's version whenever you change its entry.
-- Muz wants the own-risk, no-support notice (`NOTICE`) on the list and on every app's page. Keep it.
+- Muz wants the own-risk, no-support notice (`src/notice.ts`) on the list and on every app's page. Keep it.
+- `public/terms.html` is the terms for every app, and the apps link to it, so never rename it. Update its date when its words change.
 
 ## Rules
 - This repo is public. No personal details, real people's names, real balances, keys or codes, in text, pictures, commits or pull requests. "Muz" and made-up data are fine.

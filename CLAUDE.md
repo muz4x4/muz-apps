@@ -12,7 +12,6 @@ The public front page for Muz's apps, on GitHub Pages. Plain TypeScript with no 
 - The 4x4 game's first picture is the white LandCruiser on the 4WD test track, without the camper trailer.
 - `status` is `Beta` below version 1.0 and `Released` from 1.0. Check it against the app's version whenever you change its entry.
 - Muz wants the own-risk, no-support notice (`NOTICE`) on the list and on every app's page. Keep it.
-- Set `mit` only when the app's own repo has an MIT `LICENSE` file.
 
 ## Rules
 - This repo is public. No personal details, real people's names, real balances, keys or codes, in text, pictures, commits or pull requests. "Muz" and made-up data are fine.

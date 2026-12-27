@@ -1,5 +1,5 @@
 import { NOTICE, type App } from './apps.ts';
-import { el, licenceLink, statusLabel } from './dom.ts';
+import { el, statusLabel } from './dom.ts';
 
 export function detailPage(app: App): HTMLElement[] {
   const url = `https://muz4x4.github.io/${app.path}`;
@@ -32,7 +32,6 @@ export function detailPage(app: App): HTMLElement[] {
         bullets(app.benefits),
         el('details', {}, el('summary', {}, 'Features'), bullets(app.features)),
         el('details', {}, el('summary', {}, 'Good to know'), el('p', {}, app.goodToKnow)),
-        app.mit && el('p', { className: 'quiet url' }, 'Free and open source under the ', licenceLink(app.path.split('/')[0]!), '.'),
       ),
       el(
         'div',

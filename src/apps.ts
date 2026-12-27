@@ -14,7 +14,6 @@ export interface App {
   category: Category;
   path: string; // after https://muz4x4.github.io/
   status: 'Beta' | 'Released'; // Beta until the app reaches version 1.0
-  mit?: true; // only when the app's own repo has an MIT LICENSE file
   line: string;
   about: string;
   shots: [Shot, ...Shot[]];
@@ -74,7 +73,6 @@ export const APPS: App[] = [
     category: 'Money',
     path: 'muz-spend-analyser/',
     status: 'Beta',
-    mit: true,
     line: 'See where your money goes',
     about: 'Shows where your money goes, using the statements your bank already gives you. It runs entirely on your own device.',
     shots: [
@@ -104,7 +102,6 @@ export const APPS: App[] = [
     category: 'Money',
     path: 'muz-portfolio/',
     status: 'Beta',
-    mit: true,
     line: 'Watch your stocks and cash',
     about: 'Watches your stocks and cash in Australian dollars. It never trades.',
     shots: [{ file: 'portfolio.jpg', text: 'Holdings beside a stock chart' }],
@@ -183,7 +180,6 @@ export const APPS: App[] = [
     category: 'Work',
     path: 'Cadence/',
     status: 'Beta',
-    mit: true,
     line: 'Plan church communications in one grid',
     about: 'Puts posts, emails, events and projects on one timeline, for a church with several campuses.',
     shots: [{ file: 'cadence.jpg', text: 'Three weeks across two campuses' }],

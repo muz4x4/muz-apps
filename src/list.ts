@@ -1,5 +1,5 @@
-import { APPS, CATEGORIES, type App, type Category } from './apps.ts';
-import { el } from './dom.ts';
+import { APPS, CATEGORIES, NOTICE, type App, type Category } from './apps.ts';
+import { el, statusLabel } from './dom.ts';
 import { search } from './search.ts';
 
 // Kept while an app is open, so that going back returns to the same list
@@ -53,12 +53,15 @@ export function listPage(): HTMLElement[] {
       ),
       el('div', { className: 'search' }, el('label', { htmlFor: 'find' }, 'Search apps'), box),
     ),
+    el('p', { className: 'notice' }, NOTICE),
     tiles,
     results,
     el(
       'footer',
       {},
-      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Apps marked Trial are still being tested.',
+      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Beta apps are pre-release: they are still being tested and may change or lose data. This page is under the ',
+      el('a', { href: 'https://github.com/muz4x4/muz-apps/blob/main/LICENSE' }, 'MIT licence'),
+      '.',
     ),
   ];
 }
@@ -68,6 +71,6 @@ const card = (app: App) =>
     'a',
     { className: 'card', href: `#${app.id}` },
     el('img', { src: `shots/${app.shots[0].file}`, alt: '', loading: 'lazy' }),
-    el('h3', {}, app.name, app.trial && el('span', { className: 'trial' }, 'Trial')),
+    el('h3', {}, app.name, statusLabel(app.status)),
     el('p', {}, app.line),
   );

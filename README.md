@@ -13,3 +13,5 @@ Link straight to one app by adding its id, such as https://muz4x4.github.io/muz-
 3. Run `npm ci`, then `npm run check`.
 
 `public/figtree.woff2` is [Figtree](https://github.com/erikdkennedy/figtree), under the SIL Open Font License in `public/figtree-licence.txt`.
+
+Muz Apps is under the MIT licence, in `LICENSE`. Each app has its own licence in its own repo.

@@ -1,0 +1,193 @@
+// Every app on the page. The words and pictures of an entry come from that app's own help: see CLAUDE.md.
+export const CATEGORIES = ['Music', 'Money', 'Games and practice', 'Work'] as const;
+
+export type Category = (typeof CATEGORIES)[number];
+
+export interface Shot {
+  file: string; // in public/shots
+  text: string;
+}
+
+export interface App {
+  id: string; // the end of this page's link to the app, such as #page-turner
+  name: string;
+  category: Category;
+  path: string; // after https://muz4x4.github.io/
+  trial?: true;
+  line: string;
+  about: string;
+  shots: [Shot, ...Shot[]];
+  benefits: string[];
+  features: string[];
+  goodToKnow: string;
+}
+
+export const APPS: App[] = [
+  {
+    id: 'page-turner',
+    name: 'Muz Page Turner',
+    category: 'Music',
+    path: 'muz-page-turner/',
+    line: 'Your band’s songbook on iPad and iPhone',
+    about: 'Pick a set, press the pedal, play. The pages turn all the way through the set, with no internet needed.',
+    shots: [
+      { file: 'page-turner-play.jpg', text: 'Play' },
+      { file: 'page-turner-sets.jpg', text: 'Sets' },
+      { file: 'page-turner-library.jpg', text: 'Library' },
+      { file: 'page-turner-youtube.jpg', text: 'YouTube' },
+    ],
+    benefits: [
+      'Hands free on stage: the pedal turns pages and goes straight into the next song.',
+      'Never let down by Wi-Fi: songs, notes and sets live on your device.',
+      'Practise smarter: play any set as YouTube videos, slow them down and jump back.',
+    ],
+    features: [
+      'Works with a Bluetooth pedal, a tap or a swipe',
+      'Draw and type notes on a song',
+      'Change the key of a song',
+      'Each gig has its own sets and Run Sheet',
+      'Back up on one device and restore on another',
+    ],
+    goodToKnow: 'Each device keeps its own songs. YouTube and Google Drive backups need internet.',
+  },
+  {
+    id: 'bass-trainer',
+    name: 'Muz Bass Trainer',
+    category: 'Music',
+    path: 'muz-simple-apps/bass-trainer.html',
+    line: 'Scales, modes and fingering',
+    about: 'Shows scales, modes and chord tones on a bass neck, with fingering.',
+    shots: [{ file: 'bass-trainer.jpg', text: 'A minor pentatonic with fingering' }],
+    benefits: ['See the whole neck at once.', 'Learn which finger to use, not only the notes.'],
+    features: ['All twelve keys', 'Scales, modes and arpeggios', 'Chord tones laid over a scale'],
+    goodToKnow: 'There is nothing to set up.',
+  },
+  {
+    id: 'spend-analyser',
+    name: 'Muz Spend Analyser',
+    category: 'Money',
+    path: 'muz-spend-analyser/',
+    trial: true,
+    line: 'See where your money goes',
+    about: 'Shows where your money goes, using the statements your bank already gives you. It runs entirely on your own device.',
+    shots: [
+      { file: 'spend-overview.jpg', text: 'Overview: spending by group' },
+      { file: 'spend-budget.jpg', text: 'Budget: how the month is tracking' },
+    ],
+    benefits: [
+      'Private: your data is encrypted on your device with your passphrase and never sent anywhere.',
+      'Checked: it reads every transaction and makes sure the balances add up.',
+      'Clear: transfers between your own accounts aren’t counted twice.',
+    ],
+    features: [
+      'Statements from any bank or card, as PDF or CSV',
+      'Budget and tracking',
+      'Recurring payments',
+      'Trips',
+      'Spreadsheet for your accountant',
+      'Business accounts',
+      'Works offline',
+      'Demo with made-up data',
+    ],
+    goodToKnow: 'Nobody can recover your data if you forget your passphrase.',
+  },
+  {
+    id: 'portfolio',
+    name: 'Muz Portfolio',
+    category: 'Money',
+    path: 'muz-portfolio/',
+    trial: true,
+    line: 'Watch your stocks and cash',
+    about: 'Watches your stocks and cash in Australian dollars. It never trades.',
+    shots: [{ file: 'portfolio.jpg', text: 'Holdings beside a stock chart' }],
+    benefits: [
+      'Private: your holdings stay on your device.',
+      'Works offline with the last known prices.',
+      'Prices before and after hours are shown separately.',
+    ],
+    features: [
+      'Holdings and a watchlist',
+      'Charts from one day to all time',
+      'Trades and cash, with undo and redo',
+      'Encrypted backups',
+      'Demo with made-up data',
+    ],
+    goodToKnow:
+      'Prices can be wrong or late, and nothing here is financial advice. Live prices need free keys from Finnhub and Twelve Data. Tax, dividends, fees and debts are left out.',
+  },
+  {
+    id: 'btc-board',
+    name: 'BTC Board',
+    category: 'Money',
+    path: 'muz-simple-apps/btc-board.html',
+    line: 'Bitcoin price, full screen',
+    about: 'Full-screen Bitcoin price and chart, in US or Australian dollars.',
+    shots: [{ file: 'btc-board.jpg', text: 'The last 24 hours, with made-up prices' }],
+    benefits: ['Easy to read from across the room.'],
+    features: ['US or Australian dollars', 'Charts from one hour to one year', 'Can sleep overnight'],
+    goodToKnow: 'Needs internet. Prices come from CoinGecko.',
+  },
+  {
+    id: 'muz-4x4',
+    name: 'Muz 4x4',
+    category: 'Games and practice',
+    path: 'muz-simple-apps/muz-4x4.html',
+    line: 'Learn four-wheel driving, then go wild',
+    about: 'A 3D driving game that teaches the four-wheel-drive controls and the reasons for them, then lets you break things.',
+    shots: [
+      { file: 'muz-4x4-fire.jpg', text: 'Out through the ring of fire on the 4WD test track' },
+      { file: 'muz-4x4-loop.jpg', text: 'Loop the loop, if you are fast enough' },
+    ],
+    benefits: [
+      'Learn which control to use, in what order and why.',
+      'Crash as much as you like: the car bends, drops parts and keeps driving.',
+      'Race up to seven computer drivers with no internet.',
+    ],
+    features: [
+      '4WD test track with 29 obstacles, each with an easy way round',
+      'Coaching you can turn on or off',
+      'Ten terrains to join into your own scenes',
+      'Four-wheel drives, cars and motorbikes',
+      'Car toughness from normal to indestructible',
+      'Up to six people can race on their own phones',
+    ],
+    goodToKnow:
+      'The physics is an approximation, so never use it to judge whether a real slope, river or recovery is safe. Animals and people are never hurt. Racing friends needs a free race server.',
+  },
+  {
+    id: 'holdem-trainer',
+    name: 'Muz Hold’em Trainer',
+    category: 'Games and practice',
+    path: 'muz-simple-apps/holdem-trainer.html',
+    line: 'Poker practice with coaching',
+    about: 'Practise Texas hold’em against three computer players, with coaching.',
+    shots: [{ file: 'holdem.jpg', text: 'Fold, call or raise' }],
+    benefits: ['Learn without losing money.', 'Ask for advice only when you want it.'],
+    features: ['Three computer players', 'Advice and starting-hand tiers', 'Look back at the last hand'],
+    goodToKnow: 'Play chips only.',
+  },
+  {
+    id: 'cadence',
+    name: 'Cadence',
+    category: 'Work',
+    path: 'Cadence/',
+    trial: true,
+    line: 'Plan church communications in one grid',
+    about: 'Puts posts, emails, events and projects on one timeline, for a church with several campuses.',
+    shots: [{ file: 'cadence.jpg', text: 'Three weeks across two campuses' }],
+    benefits: [
+      'See every campus on one timeline.',
+      'Change it on one device and your others pick it up within seconds.',
+      'Keep working offline: changes are joined up when you reconnect.',
+    ],
+    features: [
+      'Day, week, month and year views',
+      'Rows by campus, channel or project',
+      'Sync through your own Google Drive',
+      'Share a view-only plan',
+      'Automatic backups',
+      'Demo with made-up data',
+    ],
+    goodToKnow: 'It plans and schedules. It does not send posts or emails.',
+  },
+];

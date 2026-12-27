@@ -1,0 +1,16 @@
+{
+  "name": "muz-apps",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "rm -rf dist && cp -r public dist && tsc",
+    "test": "node --test test/*.test.ts",
+    "links": "node test/live.ts",
+    "check": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}

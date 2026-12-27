@@ -177,8 +177,8 @@ export const APPS: App[] = [
     category: 'Work',
     path: 'Cadence/',
     status: 'Beta',
-    line: 'Plan church communications in one grid',
-    about: 'Puts posts, emails, events and projects on one timeline, for a church with several campuses.',
+    line: 'Multi-campus communications management',
+    about: 'Plan posts, emails, events and projects on one timeline, for any organisation with more than one campus.',
     shots: [{ file: 'cadence.jpg', text: 'Three weeks across two campuses' }],
     benefits: [
       'See every campus on one timeline.',

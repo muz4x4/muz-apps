@@ -13,7 +13,7 @@ export interface App {
   name: string;
   category: Category;
   path: string; // after https://muz4x4.github.io/
-  trial?: true;
+  status: 'Beta' | 'Released'; // Beta until the app reaches version 1.0
   line: string;
   about: string;
   shots: [Shot, ...Shot[]];
@@ -22,12 +22,16 @@ export interface App {
   goodToKnow: string;
 }
 
+export const NOTICE =
+  'Use these apps at your own risk. They come with no support, and no responsibility is taken for any loss, damage or mistake.';
+
 export const APPS: App[] = [
   {
     id: 'page-turner',
     name: 'Muz Page Turner',
     category: 'Music',
     path: 'muz-page-turner/',
+    status: 'Released',
     line: 'Your band’s songbook on iPad and iPhone',
     about: 'Pick a set, press the pedal, play. The pages turn all the way through the set, with no internet needed.',
     shots: [
@@ -55,6 +59,7 @@ export const APPS: App[] = [
     name: 'Muz Bass Trainer',
     category: 'Music',
     path: 'muz-simple-apps/bass-trainer.html',
+    status: 'Released',
     line: 'Scales, modes and fingering',
     about: 'Shows scales, modes and chord tones on a bass neck, with fingering.',
     shots: [{ file: 'bass-trainer.jpg', text: 'A minor pentatonic with fingering' }],
@@ -67,7 +72,7 @@ export const APPS: App[] = [
     name: 'Muz Spend Analyser',
     category: 'Money',
     path: 'muz-spend-analyser/',
-    trial: true,
+    status: 'Beta',
     line: 'See where your money goes',
     about: 'Shows where your money goes, using the statements your bank already gives you. It runs entirely on your own device.',
     shots: [
@@ -96,7 +101,7 @@ export const APPS: App[] = [
     name: 'Muz Portfolio',
     category: 'Money',
     path: 'muz-portfolio/',
-    trial: true,
+    status: 'Beta',
     line: 'Watch your stocks and cash',
     about: 'Watches your stocks and cash in Australian dollars. It never trades.',
     shots: [{ file: 'portfolio.jpg', text: 'Holdings beside a stock chart' }],
@@ -120,6 +125,7 @@ export const APPS: App[] = [
     name: 'BTC Board',
     category: 'Money',
     path: 'muz-simple-apps/btc-board.html',
+    status: 'Released',
     line: 'Bitcoin price, full screen',
     about: 'Full-screen Bitcoin price and chart, in US or Australian dollars.',
     shots: [{ file: 'btc-board.jpg', text: 'The last 24 hours, with made-up prices' }],
@@ -132,6 +138,7 @@ export const APPS: App[] = [
     name: 'Muz 4x4',
     category: 'Games and practice',
     path: 'muz-simple-apps/muz-4x4.html',
+    status: 'Released',
     line: 'Learn four-wheel driving, then go wild',
     about: 'A 3D driving game that teaches the four-wheel-drive controls and the reasons for them, then lets you break things.',
     shots: [
@@ -159,6 +166,7 @@ export const APPS: App[] = [
     name: 'Muz Hold’em Trainer',
     category: 'Games and practice',
     path: 'muz-simple-apps/holdem-trainer.html',
+    status: 'Released',
     line: 'Poker practice with coaching',
     about: 'Practise Texas hold’em against three computer players, with coaching.',
     shots: [{ file: 'holdem.jpg', text: 'Fold, call or raise' }],
@@ -171,7 +179,7 @@ export const APPS: App[] = [
     name: 'Cadence',
     category: 'Work',
     path: 'Cadence/',
-    trial: true,
+    status: 'Beta',
     line: 'Plan church communications in one grid',
     about: 'Puts posts, emails, events and projects on one timeline, for a church with several campuses.',
     shots: [{ file: 'cadence.jpg', text: 'Three weeks across two campuses' }],

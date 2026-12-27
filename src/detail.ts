@@ -1,5 +1,5 @@
-import type { App } from './apps.ts';
-import { el } from './dom.ts';
+import { NOTICE, type App } from './apps.ts';
+import { el, statusLabel } from './dom.ts';
 
 export function detailPage(app: App): HTMLElement[] {
   const url = `https://muz4x4.github.io/${app.path}`;
@@ -22,8 +22,9 @@ export function detailPage(app: App): HTMLElement[] {
         'div',
         { className: 'words' },
         el('h1', {}, app.name),
-        el('p', { className: 'quiet' }, app.category, app.trial && el('span', { className: 'trial' }, 'Trial')),
+        el('p', { className: 'quiet' }, app.category, statusLabel(app.status)),
         el('p', {}, app.about),
+        el('p', { className: 'notice' }, app.status === 'Beta' && 'This is a beta, still being tested. ', NOTICE),
         el('a', { className: 'open', href: url }, 'Open the app'),
         copy,
         el('p', { className: 'quiet url' }, url),

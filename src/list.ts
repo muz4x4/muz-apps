@@ -1,5 +1,5 @@
 import { APPS, CATEGORIES, NOTICE, type App, type Category } from './apps.ts';
-import { el, statusLabel } from './dom.ts';
+import { el, licenceLink, statusLabel } from './dom.ts';
 import { search } from './search.ts';
 
 // Kept while an app is open, so that going back returns to the same list
@@ -59,7 +59,9 @@ export function listPage(): HTMLElement[] {
     el(
       'footer',
       {},
-      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Beta apps are pre-release: they are still being tested and may change or lose data.',
+      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Beta apps are pre-release: they are still being tested and may change or lose data. This page is under the ',
+      licenceLink('muz-apps'),
+      '.',
     ),
   ];
 }

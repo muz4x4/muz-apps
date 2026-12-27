@@ -14,3 +14,7 @@ export function el<K extends keyof HTMLElementTagNameMap>(
 }
 
 export const statusLabel = (status: App['status']) => el('span', { className: `status ${status.toLowerCase()}` }, status);
+
+/** Links to the licence file in one of Muz's repos. */
+export const licenceLink = (repo: string) =>
+  el('a', { className: 'link', href: `https://github.com/muz4x4/${repo}/blob/main/LICENSE` }, 'MIT licence');

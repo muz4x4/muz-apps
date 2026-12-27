@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, globSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import { APPS, CATEGORIES } from '../src/apps.ts';
 import { search } from '../src/search.ts';
@@ -26,4 +26,10 @@ test('search needs every word, in any order and any capitals', () => {
   assert.deepEqual(names("hold'em"), names('hold’em'));
   assert.equal(names('').length, APPS.length);
   assert.deepEqual(names('nosuchapp'), []);
+});
+
+test('no email address or key is published', () => {
+  for (const file of globSync(['src/*', 'public/*.{html,css}', '*.md'])) {
+    assert.doesNotMatch(readFileSync(file, 'utf8'), /[\w.+-]+@[\w-]+\.\w|AIza[\w-]{20}|gh[a-z]_\w{20}|sk-[\w-]{20}|PRIVATE KEY/, file);
+  }
 });

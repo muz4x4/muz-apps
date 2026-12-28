@@ -1,10 +1,12 @@
 {
   "name": "muz-apps",
-  "version": "0.3.11",
+  "version": "0.3.12",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build": "rm -rf dist && cp -r public dist && tsc",
     "test": "node --test test/*.test.ts",

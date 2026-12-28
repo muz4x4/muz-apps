@@ -19,3 +19,12 @@ addEventListener('scroll', () => {
 });
 addEventListener('hashchange', show);
 show();
+
+navigator.serviceWorker?.register('sw.js');
+
+// A Home Screen icon or a tab can bring back a page opened days ago, so load it again after ten minutes away
+let hiddenAt = Infinity;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) hiddenAt = Date.now();
+  else if (navigator.onLine && Date.now() - hiddenAt > 600_000) location.reload();
+});

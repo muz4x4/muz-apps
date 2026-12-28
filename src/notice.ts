@@ -5,6 +5,6 @@ export const notice = (beta = false) =>
     'p',
     { className: 'notice' },
     beta && 'This is a beta, still being tested. ',
-    'Use these apps at your own risk. They come with no support, and no responsibility is taken for any loss, damage or mistake. ',
+    '© 2026 Muz. Free to use at your own risk. The apps come with no support, and no responsibility is taken for any loss, damage or mistake. ',
     el('a', { href: 'terms.html' }, 'Terms of use'),
   );

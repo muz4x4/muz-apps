@@ -60,8 +60,17 @@ export const APPS: App[] = [
     line: 'Scales, modes and fingering',
     about: 'Shows scales, modes and chord tones on a bass neck, with fingering.',
     shots: [{ file: 'bass-trainer.jpg', text: 'A minor pentatonic with fingering' }],
-    benefits: ['See the whole neck at once.', 'Learn which finger to use, not only the notes.'],
-    features: ['All twelve keys', 'Scales, modes and arpeggios', 'Chord tones laid over a scale'],
+    benefits: [
+      'See the whole neck at once.',
+      'Learn which finger to use, not only the notes.',
+      'Works with no internet once you have opened it.',
+    ],
+    features: [
+      'All twelve keys, on a 4 or 5-string bass',
+      'Scales, modes and arpeggios',
+      'A second scale laid over the first',
+      'The seven modes side by side',
+    ],
     goodToKnow: 'There is nothing to set up.',
   },
   {
@@ -126,8 +135,16 @@ export const APPS: App[] = [
     line: 'Bitcoin price, full screen',
     about: 'Full-screen Bitcoin price and chart, in US or Australian dollars.',
     shots: [{ file: 'btc-board.jpg', text: 'The last 24 hours, with made-up prices' }],
-    benefits: ['Easy to read from across the room.'],
-    features: ['US or Australian dollars', 'Charts from one hour to one year', 'Can sleep overnight'],
+    benefits: [
+      'Easy to read from across the room.',
+      'Keeps itself up to date, and asks the device to keep its screen on.',
+    ],
+    features: [
+      'US or Australian dollars',
+      'Charts from one hour to one year, with the high and low marked',
+      'Can go dark overnight',
+      'An LED sign look',
+    ],
     goodToKnow: 'Needs internet. Prices come from CoinGecko.',
   },
   {
@@ -172,9 +189,19 @@ export const APPS: App[] = [
     line: 'Poker practice with coaching',
     about: 'Practise Texas hold’em against three computer players, with coaching.',
     shots: [{ file: 'holdem.jpg', text: 'Fold, call or raise' }],
-    benefits: ['Learn without losing money.', 'Ask for advice only when you want it.'],
-    features: ['Three computer players', 'Advice and starting-hand tiers', 'Look back at the last hand'],
-    goodToKnow: 'Play chips only.',
+    benefits: [
+      'Learn without losing money. It uses play chips only.',
+      'Ask for advice only when you want it.',
+      'Works with no internet once you have opened it.',
+    ],
+    features: [
+      'Three computer players',
+      'Advice and starting-hand tiers',
+      'Warnings about hands that could beat yours',
+      'Look back at the last hand',
+      'Easy or Intermediate, or your own mix',
+    ],
+    goodToKnow: 'Chips and scores are not saved when you close it.',
   },
   {
     id: 'cadence',

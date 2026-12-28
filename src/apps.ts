@@ -139,7 +139,9 @@ export const APPS: App[] = [
     line: 'Learn four-wheel driving, then go wild',
     about: 'A 3D driving game that teaches the four-wheel-drive controls and the reasons for them, then lets you break things.',
     shots: [
-      { file: 'muz-4x4-fire.jpg', text: 'Out through the ring of fire on the 4WD test track' },
+      { file: 'muz-4x4-diggers.jpg', text: 'Bulldozers and excavators try to stop you before the spiral' },
+      { file: 'muz-4x4-mines.jpg', text: 'Through the minefield, with the rock crusher next' },
+      { file: 'muz-4x4-spiral.jpg', text: 'Over the bridge on the spiral, with the fuel dump on fire behind' },
       { file: 'muz-4x4-loop.jpg', text: 'Loop the loop, if you are fast enough' },
     ],
     benefits: [

@@ -60,9 +60,7 @@ export function listPage(): HTMLElement[] {
     el(
       'footer',
       {},
-      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Beta apps are pre-release: they are still being tested and may change or lose data. This page is under the ',
-      el('a', { href: 'https://github.com/muz4x4/muz-apps/blob/main/LICENSE' }, 'MIT licence'),
-      '.',
+      'What you enter stays on your own device unless you choose to back it up elsewhere. Screenshots show made-up data. Beta apps are pre-release: they are still being tested and may change or lose data.',
     ),
   ];
 }

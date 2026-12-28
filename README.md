@@ -14,4 +14,4 @@ Link straight to one app by adding its id, such as https://muz4x4.github.io/muz-
 
 `public/figtree.woff2` is [Figtree](https://github.com/erikdkennedy/figtree), under the SIL Open Font License in `public/figtree-licence.txt`.
 
-Muz Apps is under the MIT licence, in `LICENSE`. Each app has its own licence in its own repo.
+© 2026 Muz. All rights reserved. Provided as is, with no warranty. See the [terms](https://muz4x4.github.io/muz-apps/terms.html).

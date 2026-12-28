@@ -212,9 +212,9 @@ export const APPS: App[] = [
     line: 'Can’t decide what to do? Let Pickle pick',
     about: 'Put things to do in a list. Pickle picks one for you, with a bit of a show.',
     shots: [
+      { file: 'pickle-winner.jpg', text: 'The winner is celebrated' },
       { file: 'pickle-globe.jpg', text: 'Snow globe: when the snow settles, one job still shows' },
       { file: 'pickle-bowling.jpg', text: 'Bowling: the last pin standing wins' },
-      { file: 'pickle-winner.jpg', text: 'The winner is celebrated' },
       { file: 'pickle-pickers.jpg', text: 'Choose a picker, or be surprised' },
     ],
     benefits: [

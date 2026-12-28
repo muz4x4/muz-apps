@@ -1,5 +1,5 @@
 // Every app on the page. The words and pictures of an entry come from that app's own help: see CLAUDE.md.
-export const CATEGORIES = ['Music', 'Money', 'Games and practice', 'Work'] as const;
+export const CATEGORIES = ['Music', 'Money', 'Games', 'Work'] as const;
 
 export type Category = (typeof CATEGORIES)[number];
 
@@ -150,7 +150,7 @@ export const APPS: App[] = [
   {
     id: 'muz-4x4',
     name: 'Muz 4x4',
-    category: 'Games and practice',
+    category: 'Games',
     path: 'muz-simple-apps/muz-4x4.html',
     status: 'Released',
     line: 'Learn four-wheel driving, then go wild',
@@ -183,7 +183,7 @@ export const APPS: App[] = [
   {
     id: 'holdem-trainer',
     name: 'Muz Hold’em Trainer',
-    category: 'Games and practice',
+    category: 'Games',
     path: 'muz-simple-apps/holdem-trainer.html',
     status: 'Released',
     line: 'Poker practice with coaching',
@@ -206,13 +206,15 @@ export const APPS: App[] = [
   {
     id: 'pickle',
     name: 'Pickle',
-    category: 'Games and practice',
+    category: 'Games',
     path: 'muz-pickle/',
     status: 'Beta',
     line: 'Can’t decide what to do? Let Pickle pick',
     about: 'Put things to do in a list. Pickle picks one for you, with a bit of a show.',
     shots: [
       { file: 'pickle-winner.jpg', text: 'The winner is celebrated' },
+      { file: 'pickle-race.jpg', text: 'Animal race: the first one home wins' },
+      { file: 'pickle-birds.jpg', text: 'Last bird in the tree: the others fly off' },
       { file: 'pickle-globe.jpg', text: 'Snow globe: when the snow settles, one job still shows' },
       { file: 'pickle-bowling.jpg', text: 'Bowling: the last pin standing wins' },
       { file: 'pickle-pickers.jpg', text: 'Choose a picker, or be surprised' },

@@ -140,8 +140,11 @@ export const APPS: App[] = [
     about: 'A 3D driving game that teaches the four-wheel-drive controls and the reasons for them, then lets you break things.',
     shots: [
       { file: 'muz-4x4-diggers.jpg', text: 'Bulldozers and excavators try to stop you before the spiral' },
+      { file: 'muz-4x4-bush.jpg', text: 'Adventure bikes and four-wheel drives racing in the bush' },
+      { file: 'muz-4x4-mud.jpg', text: 'Flat out through a bog hole' },
       { file: 'muz-4x4-mines.jpg', text: 'Through the minefield, with the rock crusher next' },
       { file: 'muz-4x4-spiral.jpg', text: 'Over the bridge on the spiral, with the fuel dump on fire behind' },
+      { file: 'muz-4x4-road.jpg', text: 'The road bike on the Winding road' },
       { file: 'muz-4x4-loop.jpg', text: 'Loop the loop, if you are fast enough' },
     ],
     benefits: [
@@ -150,10 +153,10 @@ export const APPS: App[] = [
       'Race up to seven computer drivers with no internet.',
     ],
     features: [
-      '4WD test track with 29 obstacles, each with an easy way round',
+      '4WD test track with 31 obstacles, each with an easy way round',
       'Coaching you can turn on or off',
       'Ten terrains to join into your own scenes',
-      'Four-wheel drives, cars and motorbikes',
+      'Eight vehicles: four 4WDs, two road cars, an adventure bike and a road bike',
       'Car toughness from normal to indestructible',
       'Up to six people can race on their own phones',
     ],

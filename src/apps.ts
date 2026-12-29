@@ -19,6 +19,8 @@ export interface App {
   shots: [Shot, ...Shot[]];
   benefits: string[];
   features: string[];
+  /** Something to do before using it, always in view. */
+  warning?: string;
   goodToKnow: string;
 }
 
@@ -110,6 +112,8 @@ export const APPS: App[] = [
     status: 'Beta',
     line: 'Watch your stocks and cash',
     about: 'Watches your stocks and cash in Australian dollars. It never trades. Tested with IG Australia share trading accounts.',
+    warning:
+      'Google Drive backup and sync only work once Muz has added your Google account. Ask Muz to add you, and give the email address you use with Google. Everything else works without it, including backups to a file.',
     shots: [
       { file: 'portfolio.jpg', text: 'On an iPad: the total and every holding, beside a stock’s graph' },
       { file: 'portfolio-home.jpg', text: 'Home: the total, and each holding' },
@@ -138,7 +142,7 @@ export const APPS: App[] = [
       'A demo with made-up data',
     ],
     goodToKnow:
-      'Prices can be wrong or late, and nothing here is financial advice. Live prices need free keys from Finnhub and Twelve Data. With another broker, load a Yahoo Finance file or add trades by hand. Tax and debts are left out, and dividends never count in a stock’s gain. Google Drive backup and sync between devices is coming, and works now only for people on its test list.',
+      'Prices can be wrong or late, and nothing here is financial advice. Live prices need free keys from Finnhub and Twelve Data. With another broker, load a Yahoo Finance file or add trades by hand. Tax and debts are left out, and dividends never count in a stock’s gain. Google Drive backup and sync between devices needs Muz to add your Google account first, and Google asks you to sign in again at least every 7 days.',
   },
   {
     id: 'btc-board',

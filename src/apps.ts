@@ -113,7 +113,7 @@ export const APPS: App[] = [
     line: 'Watch your stocks and cash',
     about: 'Watches your stocks and cash in Australian dollars. It never trades. Tested with IG Australia share trading accounts.',
     warning:
-      'Google Drive backup and sync only work once Muz has added your Google account. Ask Muz to add you, and give the email address you use with Google. Everything else works without it, including backups to a file.',
+      'Google Drive backup and sync only work once Muz has added your Google account. Ask Muz to add you, and give the address of that account. It must be a Google account: usually Gmail, or another email you already sign in to Google with. A plain Outlook or iCloud address won’t work. Everything else works without it, including backups to a file.',
     shots: [
       { file: 'portfolio.jpg', text: 'On an iPad: the total and every holding, beside a stock’s graph' },
       { file: 'portfolio-home.jpg', text: 'Home: the total, and each holding' },

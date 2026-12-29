@@ -132,7 +132,7 @@ export const APPS: App[] = [
       'Live US stock, Bitcoin, gold and exchange rate prices',
       'A watchlist, apart from what you hold',
       'Graphs of your portfolio’s value, profit and cash, and of each stock',
-      'A full-screen chart with averages, Bollinger Bands, RSI, comparisons and price alerts',
+      'A full-screen chart with averages, Bollinger Bands, RSI and comparisons',
       'A ticker display that keeps your screen on',
       'Cash to the cent, and all the money you’ve put in and taken out',
       'Stocks you’ve sold, with their final profit',

@@ -25,6 +25,7 @@ export function detailPage(app: App): HTMLElement[] {
         el('h1', {}, app.name),
         el('p', { className: 'quiet' }, app.category, statusLabel(app.status)),
         el('p', {}, app.about),
+        app.warning !== undefined && el('p', { className: 'notice' }, el('strong', {}, 'Ask first. '), app.warning),
         notice(app.status === 'Beta'),
         el('a', { className: 'open', href: url }, 'Open the app'),
         copy,

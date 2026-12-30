@@ -122,6 +122,7 @@ export const APPS: App[] = [
       { file: 'portfolio-risk.jpg', text: 'Risk: how long your money could last' },
       { file: 'portfolio-cash-and-shares.jpg', text: 'Cash and shares: which shares to sell for cash' },
       { file: 'portfolio-asset.jpg', text: 'An asset: its value over time, and each valuation' },
+      { file: 'portfolio-indicators.jpg', text: 'Further down Home: assets, watchlist and indicators' },
       { file: 'portfolio-graph.jpg', text: 'A year’s value, with money in and out marked' },
       { file: 'portfolio-analyse.jpg', text: 'Analyse: a full-screen chart with bands and RSI' },
       { file: 'portfolio-ticker.jpg', text: 'Ticker display: one price, full screen' },
@@ -138,6 +139,7 @@ export const APPS: App[] = [
     features: [
       'Live US stock, Bitcoin, gold and exchange rate prices',
       'A watchlist, apart from what you hold',
+      'Indicators: market levels such as the S&P 500 at the bottom of Home, each with its graph',
       'Graphs of your portfolio, your profit, your cash and each stock',
       'Any number of assets, each with its own graph, dated valuations and comments',
       'Total assets, always on Home, with its own graph',
@@ -155,7 +157,7 @@ export const APPS: App[] = [
       'A demo with made-up data',
     ],
     goodToKnow:
-      'Prices can be wrong or late, and nothing here is financial advice. Live prices need free keys from Finnhub and Twelve Data. With another broker, load a Yahoo Finance file or add trades by hand. Tax and debts are left out, and dividends never count in a stock’s gain. Insights needs your own paid Claude account, and Google Drive connected. Google Drive needs Muz to add your Google account first, and Google asks you to sign in again at least every 7 days.',
+      'Prices can be wrong or late, and nothing here is financial advice. Live prices need free keys from Finnhub and Twelve Data, and indicators need one from Financial Modeling Prep. With another broker, load a Yahoo Finance file or add trades by hand. Tax and debts are left out, and dividends never count in a stock’s gain. Insights needs your own paid Claude account, and Google Drive connected. Google Drive needs Muz to add your Google account first, and Google asks you to sign in again at least every 7 days.',
   },
   {
     id: 'btc-board',

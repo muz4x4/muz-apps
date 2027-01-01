@@ -258,7 +258,7 @@ export const APPS: App[] = [
       'Your lists are kept on your device only. Nothing is sent anywhere.',
     ],
     features: [
-      'Eleven pickers, from an animal race to a champagne tower',
+      'Twelve pickers, from an animal race to a pool table',
       'Start with a button, or shake the phone',
       'Several lists, each with its own picture and colour',
       'Finished items are ticked off or taken away',
